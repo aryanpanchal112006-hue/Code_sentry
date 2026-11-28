@@ -1,0 +1,5 @@
+2026-11-28T10:05:01Z Run flake8 .
+2026-11-28T10:05:02Z ./greeting.py:1:1: F401 'os' imported but unused
+2026-11-28T10:05:02Z ./greeting.py:2:1: F401 'sys' imported but unused
+2026-11-28T10:05:02Z ./greeting.py:6:80: E501 line too long (104 > 79 characters)
+2026-11-28T10:05:02Z ##[error]Process completed with exit code 1.

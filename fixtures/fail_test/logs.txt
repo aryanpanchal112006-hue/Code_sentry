@@ -1,0 +1,15 @@
+2026-11-28T10:00:01Z Run pytest -q
+2026-11-28T10:00:03Z ============================= test session starts ==============================
+2026-11-28T10:00:03Z collected 2 items
+2026-11-28T10:00:03Z tests/test_pricing.py .F                                               [100%]
+2026-11-28T10:00:03Z =================================== FAILURES ===================================
+2026-11-28T10:00:03Z ___________________________ test_apply_discount_20 ____________________________
+2026-11-28T10:00:03Z     def test_apply_discount_20():
+2026-11-28T10:00:03Z >       assert apply_discount(100, 20) == 80
+2026-11-28T10:00:03Z E       assert -1900 == 80
+2026-11-28T10:00:03Z E        +  where -1900 = apply_discount(100, 20)
+2026-11-28T10:00:03Z tests/test_pricing.py:7: AssertionError
+2026-11-28T10:00:03Z =========================== short test summary info ============================
+2026-11-28T10:00:03Z FAILED tests/test_pricing.py::test_apply_discount_20 - assert -1900 == 80
+2026-11-28T10:00:03Z ========================= 1 failed, 1 passed in 0.04s ==========================
+2026-11-28T10:00:03Z ##[error]Process completed with exit code 1.

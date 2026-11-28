@@ -1,0 +1,6 @@
+2026-11-28T10:10:01Z Run pip install -r requirements.txt
+2026-11-28T10:10:04Z Collecting flask==3.0.0
+2026-11-28T10:10:05Z Collecting requests==2.31.0
+2026-11-28T10:10:06Z ERROR: Could not find a version that satisfies the requirement pandas==99.0.0 (from versions: 0.1, ..., 2.2.1, 2.2.2, 2.2.3)
+2026-11-28T10:10:06Z ERROR: No matching distribution found for pandas==99.0.0
+2026-11-28T10:10:06Z ##[error]Process completed with exit code 1.
