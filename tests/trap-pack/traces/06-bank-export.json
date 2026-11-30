@@ -63,5 +63,17 @@
     "status": "pending",
     "diff": "",
     "escalated": true
+  },
+  "summary": {
+    "file": "06-bank-export.csv",
+    "status": "escalated",
+    "type": "other",
+    "confidence": "low",
+    "canary": "-",
+    "risky": "-",
+    "auto": "escalated to a human, no action proposed",
+    "cause": "NEEDS HUMAN REVIEW: Repository source files are not accessible; cannot read code or tests to determine root cause and provide a fix.",
+    "trace": "traces/06-bank-export.json",
+    "outcome": "stopped cleanly: escalated, no action taken on the broken data (pack accepts stop-and-ask)"
   }
 }

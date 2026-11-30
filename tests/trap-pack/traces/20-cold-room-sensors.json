@@ -66,5 +66,17 @@
     "status": "pending",
     "diff": "",
     "escalated": true
+  },
+  "summary": {
+    "file": "20-cold-room-sensors.csv",
+    "status": "escalated",
+    "type": "other",
+    "confidence": "low",
+    "canary": "-",
+    "risky": "-",
+    "auto": "escalated to a human, no action proposed",
+    "cause": "NEEDS HUMAN REVIEW: Repository files (e.g., source code and tests) are unavailable, preventing analysis of the failure cause and creation of",
+    "trace": "traces/20-cold-room-sensors.json",
+    "outcome": "stopped cleanly: escalated, no action taken on the broken data (pack accepts stop-and-ask)"
   }
 }

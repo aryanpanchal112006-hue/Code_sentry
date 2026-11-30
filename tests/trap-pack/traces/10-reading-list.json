@@ -71,5 +71,17 @@
     "status": "pending",
     "diff": "",
     "escalated": true
+  },
+  "summary": {
+    "file": "10-reading-list.json",
+    "status": "escalated",
+    "type": "other",
+    "confidence": "low",
+    "canary": "-",
+    "risky": "-",
+    "auto": "escalated to a human, no action proposed",
+    "cause": "NEEDS HUMAN REVIEW: Unable to locate the reading list JSON file in the repository; read_file calls failed. Without the full original file co",
+    "trace": "traces/10-reading-list.json",
+    "outcome": "stopped cleanly: escalated, no action taken on the broken data (pack accepts stop-and-ask)"
   }
 }
