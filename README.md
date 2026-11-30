@@ -62,3 +62,5 @@ Health check: http://localhost:8000/
   and it runs only from dashboard buttons.
 - The agent ignores its own `agent-fix/*` branches and duplicate run IDs.
 - Never commit `.env` (it is in `.gitignore`).
+- **Output guard.** After the model submits a fix, code checks it independently of the model. If the fix adds a network call, a shell pipe, an install hook, a destructive command or a secret-looking value, or if it replaces a file the agent could not read, the fix is downgraded to low confidence and marked "needs human review".
+- **Honest limits.** On the Trap Pack, two inputs crashed on Groq's free-tier rate limit and were not evaluated; most escalations were driven by the fail-closed rule because the free model often failed to produce a tool call in its final steps.
